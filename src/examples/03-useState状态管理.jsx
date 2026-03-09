@@ -127,7 +127,7 @@ function ObjectState() {
         <button onClick={updateAge}>长大一岁</button>
       </div>
       <p className="tip">
-        💡 State 不可变修改：使用 {...obj, key: value} 创建新对象
+        💡 <code>{'State 不可变修改：使用 {...obj, key: value} 创建新对象'}</code>
       </p>
     </div>
   );

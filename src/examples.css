@@ -76,8 +76,7 @@ code {
 
 /* 布局容器 */
 .example-container {
-  max-width: 1200px;
-  margin: 0 auto;
+  width: 100%;
   padding: var(--spacing-lg);
 }
 
@@ -437,8 +436,7 @@ pre {
 /* 主内容区域 */
 .main-content {
   padding: var(--spacing-lg);
-  max-width: 1200px;
-  margin: 0 auto;
+  width: 100%;
 }
 
 /* 提示框样式 */

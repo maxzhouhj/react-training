@@ -86,7 +86,7 @@ function InlineEvents() {
 
       <p>计数：{count}</p>
       <p className="tip">
-        💡 onClick={handler} 不是 onClick={handler()}
+        💡 <code>{'onClick={handler} 不是 onClick={handler()}'}</code>
       </p>
     </div>
   );

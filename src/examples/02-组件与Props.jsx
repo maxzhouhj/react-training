@@ -213,7 +213,7 @@ export default function ComponentsAndProps() {
           ))}
         </div>
         <p className="tip">
-          💡 {...product} 相当于 title={product.title} price={product.price}...
+          💡 <code>{' {...product} '}</code> 相当于 <code>{'title={product.title} price={product.price}...'}</code>
         </p>
       </section>
 

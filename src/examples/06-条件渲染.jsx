@@ -454,8 +454,8 @@ export default function ConditionalRendering() {
         <h3>📌 条件渲染最佳实践</h3>
         <div className="demo-box tips-box">
           <ul>
-            <li>✅ 简单条件用三元运算符 condition ? a : b</li>
-            <li>✅ "为真才渲染"用逻辑与 {condition && <Component />}</li>
+            <li>✅ 简单条件用三元运算符 <code>condition ? a : b</code></li>
+            <li>✅ "为真才渲染"用逻辑与 <code>{'condition && <Component />'}</code></li>
             <li>✅ 复杂逻辑用 if 语句或提前 return</li>
             <li>✅ 提供默认值用 ?? 或 ||</li>
             <li>✅ 将条件逻辑抽取成单独的组件</li>
